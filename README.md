@@ -3,6 +3,8 @@
 Francisco Reyne-Pugh ([ORCID: 0000-0003-2399-8531](https://orcid.org/0000-0003-2399-8531))  
 Preprint: [arXiv:2612.27502](https://arxiv.org/abs/2612.27502)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25386632.svg)](https://doi.org/10.5281/zenodo.25386632)
+
 This repository contains the Lean 4 formalization and Python experiments for **Ashby-Tight Neuralese**. The goal is to allow AI agents to communicate using fast continuous latent vectors without opening unmonitored steganographic channels. By calibrating a concept-aligned bottleneck ($\Pi_c$) to the exact cooperative task rate ($\delta_{\text{base}} = 0$) and tracking cumulative utility loss across edges ($\lambda_1(W_{\text{tax}})$, $|\mathbf{v}_1|$), covert signaling becomes directly observable both on single links and across multi-agent graphs.
 
 ## Summary of Results
